@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engineering Portfolio</title>
+  <meta name="description" content="Engineering portfolio: embedded systems, robotics, industrial automation and hardware development.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%232d6b63%27/%3E%3Cpath d=%27M7 21l6-10 4 6 3-4 5 8z%27 fill=%27%23fafaf8%27/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top" id="brand">Portfolio</a>
+      <nav aria-label="Main">
+        <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#achievements">Achievements</a>
+        <a href="#printing">3D printing</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <div id="notice" class="notice" hidden></div>
+
+  <main id="home">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid" id="content">
+        <div>
+          <p class="mono kicker" id="h-pos"></p>
+          <h1 id="h-headline"></h1>
+          <p class="lede" id="h-intro"></p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">View projects</a>
+            <a class="btn" id="h-resume" href="#contact" hidden>Download resume</a>
+            <a class="btn" id="h-github" target="_blank" rel="noopener noreferrer" hidden>GitHub</a>
+            <a class="btn" id="h-linkedin" target="_blank" rel="noopener noreferrer" hidden>LinkedIn</a>
+          </div>
+        </div>
+        <aside class="titleblock" id="h-block" aria-label="At a glance"></aside>
+      </div>
+    </section>
+
+    <section class="section alt" id="philosophy"><div class="wrap two">
+      <blockquote class="quote" id="philosophy-text"></blockquote>
+      <div><p class="mono" style="color:var(--muted);margin-top:0">Engineering approach</p><div id="featured-strip"></div></div>
+    </div></section>
+
+    <section class="section" id="skills"><div class="wrap">
+      <div class="sec-head"><h2>Technical skills</h2><span class="mono" id="skills-count"></span></div>
+      <div class="skill-grid" id="skills-grid"></div>
+    </div></section>
+
+    <section class="section alt" id="featured"><div class="wrap">
+      <div class="sec-head"><h2>Featured projects</h2><a class="mono" href="#projects">All projects</a></div>
+      <div class="cards" id="featured-cards"></div>
+    </div></section>
+
+    <section class="section" id="projects"><div class="wrap">
+      <div class="sec-head"><h2>Projects</h2><span class="mono" id="projects-count"></span></div>
+      <div class="filters" id="filters"></div>
+      <div class="cards" id="project-cards" aria-live="polite"></div>
+    </div></section>
+
+    <section class="section alt" id="achievements"><div class="wrap">
+      <div class="sec-head"><h2>Competitions and achievements</h2></div>
+      <div class="rows" id="achievements-list"></div>
+    </div></section>
+
+    <section class="section" id="printing"><div class="wrap">
+      <div class="sec-head"><h2>3D printing and manufacturing</h2></div>
+      <div class="two"><div id="printing-text"></div><dl class="facts" id="printing-facts"></dl></div>
+    </div></section>
+
+    <section class="section alt" id="experience"><div class="wrap">
+      <div class="sec-head"><h2>Experience and education</h2></div>
+      <div id="experience-list"></div>
+    </div></section>
+
+    <section class="section" id="contact"><div class="wrap">
+      <div class="sec-head"><h2>Contact and resume</h2></div>
+      <ul class="contact-list" id="contact-list"></ul>
+      <div class="actions"><a class="btn primary" id="c-resume" href="#" hidden>Download resume</a></div>
+    </div></section>
+  </main>
+
+  <main id="detail" hidden></main>
+
+  <footer><div class="wrap" id="footer"></div></footer>
+  <noscript><p class="wrap">This portfolio needs JavaScript enabled to load its project data.</p></noscript>
+  <script src="scripts/data.js"></script>
+  <script src="scripts/snapshot.js"></script>
+  <script src="scripts/viewer.js"></script>
+  <script src="scripts/portfolio.js"></script>
+</body>
+</html>

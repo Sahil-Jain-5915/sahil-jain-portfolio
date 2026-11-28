@@ -1,0 +1,23 @@
+# ------------------------------------------------------------------
+# Files that stay on YOUR computer and are NOT published to GitHub.
+# (GitHub Desktop and git honour this file. If you upload through the
+#  GitHub website, use the ready-made *-GITHUB-UPLOAD.zip instead.)
+# ------------------------------------------------------------------
+
+# Private admin dashboard and local tools (the public site never needs them)
+portfolio-admin.html
+scripts/admin.js
+styles/admin.css
+serve.py
+build-data.py
+
+# Private resume material (old college-format resume contains personal details)
+resume/archive/
+resume/*.docx
+
+# Editor / OS clutter
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
